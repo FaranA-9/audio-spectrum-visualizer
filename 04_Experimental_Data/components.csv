@@ -1,0 +1,25 @@
+Subsystem,Designator,Measured SI value,Unit
+Reference,RREF1,9970,ohm
+Reference,RREF2,9960,ohm
+Audio,RMIXL,9980,ohm
+Audio,RMIXR,9910,ohm
+Audio,CIN,2.05e-06,F
+Audio,RIN,98100,ohm
+Bass,RLP1,8080,ohm
+Bass,RLP2,8080,ohm
+Bass,CLP1,6.66e-08,F
+Bass,CLP2,6.67e-08,F
+Bass,RLPF,6090,ohm
+Bass,RLPG,9980,ohm
+Mid,CBP1,6.86e-08,F
+Mid,RBP1,6070,ohm
+Mid,RBP2,11540,ohm
+Mid,CBP2,1.34e-08,F
+Mid,RBPF,9950,ohm
+Mid,RBPG,9930,ohm
+Treble,CHP1,1.191e-08,F
+Treble,CHP2,1.204e-08,F
+Treble,RHP1,8040,ohm
+Treble,RHP2,8040,ohm
+Treble,RHPF,6080,ohm
+Treble,RHPG,9930,ohm

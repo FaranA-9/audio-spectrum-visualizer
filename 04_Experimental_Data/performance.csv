@@ -1,0 +1,26 @@
+Subsystem,Metric,Theory,Experiment,Unit,Method / limitation,Error %
+Bass,Natural frequency,295.5348760642479,,Hz,Ideal pole frequency,
+Bass,Quality factor,0.7185259898893432,,,Not measured,
+Bass,Passband gain,1.6102204408817635,1.5272435897435896,V/V,"Mean 20, 50, 100 Hz",5.153136119221999
+Bass,Cutoff,300.23049717779855,305.99453474919034,Hz,Interpolated 300–350 Hz,1.9198707744797423
+Mid,HP stage corner,382.214646163792,,Hz,Not overall cutoff,
+Mid,LP stage corner,1029.22309870855,,Hz,Not overall cutoff,
+Mid,Amplifier gain,2.002014098690836,2,V/V,Separate signal trace,0.10060362173038515
+Mid,Peak gain,1.4598725036215832,1.3773584905660377,V/V,630 and 700 Hz,5.65213831008178
+Mid,Lower cutoff,238.43327071082717,246.18795026617963,Hz,Interpolated 240–250 Hz,3.2523479345956545
+Mid,Upper cutoff,1649.871015583169,1784.530124334551,Hz,Interpolated 1750–1800 Hz,8.161796133122852
+Mid,Bandwidth,1411.437744872342,1538.3421740683714,Hz,Upper minus lower,8.99114606060839
+Mid,Geometric center,627.2034299144816,662.8195934778737,Hz,Not measured exact peak,5.678566453032362
+Mid,Quality factor,0.4443720115839819,0.43086616531155103,,Center / bandwidth,3.039310739731045
+Treble,Natural frequency,1653.0841380545016,,Hz,Ideal pole frequency,
+Treble,Quality factor,0.7223288880161312,,,Not measured,
+Treble,Passband gain,1.6122860020140988,1.5622641509433963,V/V,Mean 5–20 kHz,3.102542043298409
+Treble,Cutoff,1618.9813505906513,1604.5703456853844,Hz,Interpolated 1600–1625 Hz,0.8901279128391079
+Treble,Local slope,40,35.31069492725955,dB/dec,Theory asymptotic; measured local 500–1000 Hz; not like-for-like,
+Treble,Passband variation,,0.20930867356329957,dB,5–20 kHz,
+Audio,Mix resistance,4972.438411261941,,ohm,Both inputs tied for test,
+Audio,Time constant,0.21129849874308698,,s,Not measured,
+Audio,Cutoff,0.7532232554354691,,Hz,Below sweep,
+Audio,Passband gain,0.9517578269428169,0.9636363636363636,V/V,50 Hz–20 kHz,1.2480629375754482
+Audio,DC bias,6,6.06,V,Earlier DC reading,0.9999999999999934
+Audio,Flatness,0.006155502527730276,0.1843809074263083,dB,20 Hz–20 kHz,2895.383505988019

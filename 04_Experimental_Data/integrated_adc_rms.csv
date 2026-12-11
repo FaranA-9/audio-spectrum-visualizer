@@ -1,0 +1,33 @@
+Run,Condition,Frequency_Hz,Window,Bass_RMS_counts,Mid_RMS_counts,Treble_RMS_counts
+noise,DMA off,0,1,4.21,2.75,12.31
+noise,DMA off,0,2,4.46,2.56,13.63
+noise,DMA off,0,3,4.05,2.41,12.4
+noise,"DMA animated, no AUX",0,1,20.86,17.73,66.88
+noise,"DMA animated, no AUX",0,2,20.56,17.25,64.83
+noise,"DMA black, no AUX",0,1,19.91,17.21,62.29
+noise,"DMA black, no AUX",0,2,20.46,17.83,67.83
+noise,"DMA black, no AUX",0,3,20.5,17.78,62.47
+baseline,"DMA animated, AUX paused",0,1,20.58,17.63,65.88
+baseline,"DMA animated, AUX paused",0,2,20.0,18.46,62.53
+lower volume,DMA animated,100,1,40.75,19.76,65.7
+lower volume,DMA animated,100,2,40.96,19.67,65.66
+lower volume,DMA animated,100,3,41,20.37,66.43
+lower volume,DMA animated,630,1,22,28.4,68.06
+lower volume,DMA animated,630,2,21.09,29,65.58
+lower volume,DMA animated,630,3,21.86,27.64,66.74
+lower volume,DMA animated,5000,1,20.1,19.25,73.57
+lower volume,DMA animated,5000,2,20.16,21.08,74.53
+higher volume,DMA animated,100,1,57.84,22.17,67.41
+higher volume,DMA animated,100,2,57.59,22.78,70.5
+higher volume,DMA animated,100,3,58.56,22.31,66.11
+higher volume,DMA animated,100,4,57.13,20.98,62.35
+higher volume,DMA animated,100,5,57.81,21.11,65.25
+higher volume,DMA animated,630,1,24.49,38.02,66.34
+higher volume,DMA animated,630,2,24.08,38.48,69.21
+higher volume,DMA animated,630,3,23.65,38.43,62.42
+higher volume,DMA animated,630,4,24.07,37.94,62.64
+higher volume,DMA animated,630,5,25.28,38.05,60.78
+higher volume,DMA animated,5000,1,20.83,21.42,84.94
+higher volume,DMA animated,5000,2,20.19,20.89,83.45
+higher volume,DMA animated,5000,3,20.43,21.28,83.79
+higher volume,DMA animated,5000,4,20.03,20.86,

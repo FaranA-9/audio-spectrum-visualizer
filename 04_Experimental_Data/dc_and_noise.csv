@@ -1,0 +1,28 @@
+Test,Node,Value,Unit
+Final DC,P0+ supply,12,V
+Final DC,REF_RAW,6,V
+Final DC,VREF,6,V
+Final DC,Audio buffer +,6.02,V
+Final DC,AUDIO_IN,6.06,V
+Final DC,BASS_OUT,6.07,V
+Final DC,Mid HP buffer,6.07,V
+Final DC,MID_OUT before repair,3.7,V
+Final DC,TREBLE_OUT,6.05,V
+Mid fault trace,D28 pin5,6.05,V
+Mid fault trace,D29 pin6,6.08,V
+Mid fault trace,D30 pin7,6.08,V
+Mid fault trace,E40 LP node,6.06,V
+Mid fault trace,E51 feedback,6.08,V
+Mid fault trace,E56 gain ref,6.05,V
+Mid fault trace,E43 capacitor ref,6.06,V
+Earlier trainer,Supply,12.01,V
+Earlier trainer,REF_RAW,6,V
+Earlier trainer,VREF,6,V
+Idle noise,REF_RAW,24,mVpp
+Idle noise,VREF,16,mVpp
+Idle noise,AUDIO_IN,16,mVpp
+Idle noise,BASS_OUT,16,mVpp
+Idle noise,Mid HP buffer,16,mVpp
+Idle noise,MID_OUT,16,mVpp
+Idle noise,TREBLE_OUT,16,mVpp
+Idle noise,Shorted probe baseline,24,mVpp

@@ -1,0 +1,11 @@
+Test,Frequency Hz,Node,Amplitude mVpp,Observation
+Mid trace,1000,B1:E12,400,
+Mid trace,1000,B2:A8,400,
+Mid trace,1000,B2:E11,344,
+Mid trace,1000,B2:D26,344,
+Mid trace,1000,B2:E35,344,
+Mid trace,1000,B2:E40,272,
+Mid trace,1000,B2:D28,272,
+Mid trace,1000,B2:D30,544,
+Mid trace,1000,B2:E46,11,"Approximate; curved square wave, before fix"
+Generator check,1000,TG315 raw output,1560,Minimum setting stated 1.4 Vpp; actual scope 1.56 Vpp

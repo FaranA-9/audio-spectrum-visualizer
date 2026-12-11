@@ -1,0 +1,17 @@
+Version 4
+SymbolType CELL
+LINE Normal 0 0 0 24
+CIRCLE Normal -24 24 24 72
+LINE Normal 0 72 0 96
+LINE Normal -6 37 6 37
+LINE Normal 0 31 0 43
+LINE Normal -6 60 6 60
+WINDOW 0 32 32 Left 2
+WINDOW 3 32 60 Left 2
+SYMATTR Prefix V
+PIN 0 0 NONE 0
+PINATTR PinName +
+PINATTR SpiceOrder 1
+PIN 0 96 NONE 0
+PINATTR PinName -
+PINATTR SpiceOrder 2

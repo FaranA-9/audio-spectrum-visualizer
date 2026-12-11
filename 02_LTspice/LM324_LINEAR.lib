@@ -1,0 +1,8 @@
+* Linear dominant-pole op-amp approximation for LM324 small-signal analysis
+* A0=100000 (assumed), GBW=1.2 MHz (typical TI LM324), no rail limits or noise
+.subckt LM324_LINEAR P M VP VN OUT
+GERR VN N P M 1
+RDOM N VN 100k
+CDOM N VN 132.6291192n
+EOUT OUT VN N VN 1
+.ends LM324_LINEAR

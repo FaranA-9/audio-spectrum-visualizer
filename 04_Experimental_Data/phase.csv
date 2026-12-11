@@ -1,0 +1,10 @@
+Filter,Hz,Raw phase deg,Converted deg,Theory deg,Abs error deg,Note
+Bass,100,29,-29,-28.00453268211314,0.9954673178868596,Inferred sign reversal; not independently verified
+Bass,300,81.2,-81.2,-91.23454981974355,10.034549819743546,Inferred sign reversal; not independently verified
+Bass,1000,146.8,-146.8,-155.74038834830912,8.940388348309114,Inferred sign reversal; not independently verified
+Mid,100,-70.5,70.5,69.78869712973808,0.7113028702619175,Inferred sign reversal; not independently verified
+Mid,630,-2.5,2.5,-0.2265423271702076,2.7265423271702076,Inferred sign reversal; not independently verified
+Mid,1500,37.3,-37.3,-41.24876601438902,3.9487660143890224,Inferred sign reversal; not independently verified
+Treble,500,-156.6,156.6,155.25496012990692,1.3450398700930748,Inferred sign reversal; not independently verified
+Treble,1650,-81.7,81.7,90.15457209964586,8.454572099645858,Inferred sign reversal; not independently verified
+Treble,5000,-24.5,24.5,27.197749351795892,2.697749351795892,Inferred sign reversal; not independently verified

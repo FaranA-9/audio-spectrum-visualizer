@@ -1,0 +1,21 @@
+Test condition,RMS counts,Vpp counts,Mean counts,Notes
+AUX silence,3.03,24,,Standalone bass ADC
+AUX 50 Hz,55,168,,Standalone
+AUX 100 Hz,38.2,115,,Standalone
+AUX 300 Hz,21,78,,Standalone
+AUX 1 kHz,10,40,,Standalone
+Matrix brightness 100,51.66,332,1603.27,Silence
+Matrix brightness 75,55,408,,Silence
+Matrix brightness 50,51,292,,Silence
+Matrix brightness 20,56,520,,Silence
+"Grounded AUX, matrix on 1",56.42,,,Mean pair 1614.8; Vpp 413 reported
+"Grounded AUX, matrix on 2",51.05,,,
+Analog standalone 1,11.81,136,1603,Approx mean
+Analog standalone 2,12.76,156,,
+Temporary divider standalone,2.28,20,1820.93,No analog or matrix
+Temporary divider matrix on 1,76.96,,,Pair mean 1818.90; Vpp 782 reported
+Temporary divider matrix on 2,80.79,,,
+Extra 100 nF 1,82.13,,,Pair mean 1824.28; Vpp 532 reported
+Extra 100 nF 2,74.51,,,
+16x averaging 1,33.25,,,Pair mean 1795.93; Vpp 174 reported
+16x averaging 2,33.41,,,Actual sampling rate not measured

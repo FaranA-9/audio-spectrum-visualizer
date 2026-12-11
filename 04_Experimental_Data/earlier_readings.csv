@@ -1,0 +1,14 @@
+Category,Measurement,Value,Unit,Note
+Reference,RREF1,9950,ohm,Earlier component set
+Reference,RREF2,9910,ohm,Earlier component set
+Reference,REF_RAW,5.98,V,Unloaded
+Reference,VREF,5.99,V,Buffered
+Audio,CIN,2.12,uF,Earlier measurement
+Bass,R1/R2,7970,ohm,Earlier set
+Bass,C1/C2,77,nF,Earlier set approximate
+Bass,Rf,6080,ohm,Earlier set
+Audio isolation,Pin5,4.28,V,Earlier troubleshooting
+Audio isolation,Pin6,4.54,V,Earlier troubleshooting
+Audio isolation,Pin7,4.74,V,Earlier troubleshooting
+Audio isolation,VREF,5.97,V,Earlier troubleshooting
+ADC,Divider output bias,1.359,V,Room test

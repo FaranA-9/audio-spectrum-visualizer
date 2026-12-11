@@ -1,0 +1,12 @@
+Stereo input conditioning (in-phase laboratory stimulus)
+VSUP VCC 0 12
+VREFSRC VREF 0 6
+VIN IN 0 DC 0 AC 1
+RMIXL IN MIX 9.98k
+RMIXR IN MIX 9.91k
+CIN MIX BIAS 2.05u
+RIN BIAS VREF 98.1k
+XU1B BIAS AUDIO_IN VCC 0 AUDIO_IN LM324_LINEAR
+.include LM324_LINEAR.lib
+.ac dec 100 10 100k
+.end

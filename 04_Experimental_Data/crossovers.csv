@@ -1,0 +1,5 @@
+Metric,Theory Hz,Log interpolation Hz,Linear interpolation Hz,Error %,Note
+Bass–Mid,292.25717174363183,270.60534619412215,347.41340530814216,7.408483911731917,Sparse combined sweep; provisional
+Mid–Treble,1540.3129082998876,1405.3909412041755,1477.353026353895,8.759386899161383,Sparse combined sweep; provisional
+Bass–Mid overlap,,59.80658448301071,,,Width of intersecting individual -3 dB bands
+Mid–Treble overlap,,179.95977864916654,,,Width of intersecting individual -3 dB bands
