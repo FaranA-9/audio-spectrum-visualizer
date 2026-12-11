@@ -73,4 +73,4 @@ Open `Project_Code_V7/Project_Code_V7.ino` in Arduino IDE. Install ESP32 board s
 
 ## Project credit and reuse
 
-Completed as a team project by EE211 Group 20 at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology. See the final report for team attribution and references. No new open-source license is asserted; obtain the relevant contributors’ permission before redistributing or reusing materials. The submitted report and original experimental records are retained without substantive edits.
+Completed as a team project by at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology. See the final report for team attribution and references. No new open-source license is asserted; obtain the relevant contributors’ permission before redistributing or reusing materials. The submitted report and original experimental records are retained without substantive edits.
